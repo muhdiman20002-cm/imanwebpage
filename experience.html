@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Experience & Growth - Muhammad Iman</title>
+    <link rel="stylesheet" href="experience.css">
+</head>
+<body>
+
+<header class="hero">
+    <h1 class="hero-title">Experience & Growth</h1>
+    <p class="hero-subtitle">
+        A deeper look into my personal and professional journey
+    </p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="experience.html" class="active">Experience</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">Family</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="container">
+
+    <!-- FILTER BUTTONS -->
+    <div class="filter-buttons reveal">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="work">Work</button>
+        <button class="filter-btn" data-category="sports">Sports</button>
+        <button class="filter-btn" data-category="academic">Academic</button>
+    </div>
+
+    <div class="progress-line"></div> <!-- Interactive progress line -->
+
+    <!-- BARISTA EXPERIENCE -->
+    <div class="exp-card reveal" data-category="work">
+        <img src="barista.jpeg" alt="Barista Experience">
+        <div class="exp-content">
+            <h2>Part-time Barista</h2>
+            <span>2023 - Rawang, Selangor</span>
+            <p>
+                After completing my SPM, I worked as a barista at a local coffee shop.
+                I gained hands-on experience in customer service, time management,
+                and teamwork. Learning to brew coffee to perfection and interacting
+                with diverse customers shaped my early work ethic and interpersonal skills.
+            </p>
+
+            <!-- Ordered list: Main responsibilities -->
+            <ol class="custom-ol">
+                <li>Prepared beverages according to standard recipes.</li>
+                <li>Managed customer orders efficiently.</li>
+                <li>Maintained cleanliness and hygiene in the café.</li>
+            </ol>
+
+            <!-- Unordered list: Key skills -->
+            <ul class="custom-ul">
+                <li>Customer Service</li>
+                <li>Time Management</li>
+                <li>Teamwork</li>
+            </ul>
+
+            <div class="skills">
+                <span>Customer Service</span>
+                <span>Time Management</span>
+                <span>Teamwork</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- BADMINTON TOURNAMENT -->
+    <div class="exp-card right reveal" data-category="sports">
+        <img src="badminton.jpeg" alt="Badminton Tournament">
+        <div class="exp-content">
+            <h2>Badminton Tournament</h2>
+            <span>2024 - UiTM Segamat</span>
+            <p>
+                Participated in the interfaculty badminton tournament at UiTM Segamat.
+                Competed with peers and achieved 3rd place, enhancing my teamwork,
+                discipline, and competitive spirit. This experience taught me resilience,
+                sportsmanship, and the importance of consistent practice.
+            </p>
+
+            <!-- Ordered list -->
+            <ol class="custom-ol">
+                <li>Trained weekly with faculty team.</li>
+                <li>Competed in matches and tournaments.</li>
+                <li>Supported team members during games.</li>
+            </ol>
+
+            <!-- Unordered list -->
+            <ul class="custom-ul">
+                <li>Teamwork</li>
+                <li>Discipline</li>
+                <li>Resilience</li>
+            </ul>
+
+            <div class="skills">
+                <span>Teamwork</span>
+                <span>Discipline</span>
+                <span>Resilience</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- STUDENT LIFE -->
+    <div class="exp-card reveal" data-category="academic">
+        <img src="studentlife.jpeg" alt="Student Life">
+        <div class="exp-content">
+            <h2>University Life</h2>
+            <span>2023 - Present</span>
+            <p>
+                Studying Diploma in Information Management at UiTM Segamat.
+                Engaged in academic projects, group assignments, and campus activities,
+                strengthening my research, communication, and analytical skills.
+            </p>
+
+            <!-- Ordered list -->
+            <ol class="custom-ol">
+                <li>Completed multiple academic projects.</li>
+                <li>Participated in group assignments and presentations.</li>
+                <li>Attended workshops and seminars.</li>
+            </ol>
+
+            <!-- Unordered list -->
+            <ul class="custom-ul">
+                <li>Research</li>
+                <li>Communication</li>
+                <li>Analytical Skills</li>
+            </ul>
+
+            <div class="skills">
+                <span>Research</span>
+                <span>Communication</span>
+                <span>Analytical Skills</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- INTERNSHIP -->
+    <div class="exp-card right reveal" data-category="work">
+        <img src="intern.jpeg" alt="Internship Experience">
+        <div class="exp-content">
+            <h2>Internship at TNB Rawang</h2>
+            <span>2025 - Rawang, Selangor</span>
+            <p>
+                Completed a professional internship at TNB Rawang.
+                Gained exposure to real-world electrical operations, office workflow,
+                and project management. Learned to apply theoretical knowledge into
+                practical tasks, and improved my problem-solving and communication skills
+                in a professional environment.
+            </p>
+
+            <!-- Ordered list -->
+            <ol class="custom-ol">
+                <li>Assisted engineers in daily operations.</li>
+                <li>Documented project progress and reports.</li>
+                <li>Participated in team meetings and problem-solving sessions.</li>
+            </ol>
+
+            <!-- Unordered list -->
+            <ul class="custom-ul">
+                <li>Project Management</li>
+                <li>Problem Solving</li>
+                <li>Professional Communication</li>
+            </ul>
+
+            <div class="skills">
+                <span>Project Management</span>
+                <span>Problem Solving</span>
+                <span>Professional Communication</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="cta-section reveal">
+        <a href="education.html" class="cta-btn">Next: Education</a>
+    </div>
+
+</div>
+
+<!-- MODAL POPUP -->
+<div class="img-modal" id="imgModal">
+    <span class="close-modal" id="closeModal">&times;</span>
+    <img id="modalImg" src="">
+</div>
+
+<footer>
+    © December 2025 - Created by Muhammad Iman | IMD318 JSI1105E
+</footer>
+
+<script>
+/* Scroll reveal */
+const reveals=document.querySelectorAll('.reveal');
+window.addEventListener('scroll',()=>reveals.forEach(r=>{
+    r.getBoundingClientRect().top<window.innerHeight-100
+    ?r.classList.add('active')
+    :r.classList.remove('active');
+}));
+
+/* Interactive Progress Line */
+const line = document.querySelector('.progress-line');
+const cards = document.querySelectorAll('.exp-card');
+window.addEventListener('scroll', () => {
+    const scrollY = window.scrollY + window.innerHeight/2;
+    let lastCard = 0;
+    cards.forEach((card, idx) => {
+        if (card.offsetTop < scrollY) lastCard = idx + 1;
+    });
+    const percentage = (lastCard / cards.length) * 100;
+    line.style.height = `${percentage}%`;
+});
+
+/* MODAL POPUP */
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+document.querySelectorAll(".exp-card img").forEach(img=>{
+    img.addEventListener("click", ()=>{
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+    });
+});
+document.getElementById("closeModal").onclick = ()=> modal.style.display = "none";
+modal.onclick = (e)=>{ if(e.target === modal) modal.style.display = "none"; }
+
+/* FILTER BUTTONS with smooth animation */
+const filterBtns = document.querySelectorAll(".filter-btn");
+filterBtns.forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+        filterBtns.forEach(b=>b.classList.remove("active"));
+        btn.classList.add("active");
+        const cat = btn.dataset.category;
+        cards.forEach(card=>{
+            if(cat==="all" || card.dataset.category===cat){
+                card.style.display="flex";
+                card.style.opacity=0;
+                setTimeout(()=> card.style.opacity=1, 50);
+            } else {
+                card.style.opacity=0;
+                setTimeout(()=> card.style.display="none", 300);
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>

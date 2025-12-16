@@ -1,0 +1,337 @@
+/* --- GLOBAL PAGE STYLE --- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #0d0d0d; /* deep dark background */
+    color: #e0e0e0;
+}
+
+/* --- HEADER / HERO SECTION WITH BACKGROUND IMAGE --- */
+header.hero {
+    text-align: center;
+    padding: 100px 20px 60px 20px;
+    background: linear-gradient(rgba(13,13,13,0.2), rgba(26,26,26,0.7)),
+                url('music.jpeg') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    overflow: hidden;
+    backdrop-filter: blur(5px); /* blur background */
+}
+
+/* pseudo-element for extra dark overlay */
+header.hero::before {
+    content: "";
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background: rgba(13,13,13,0.5);
+    z-index:0;
+}
+
+/* make sure header content stays above background */
+header.hero * {
+    position: relative;
+    z-index:1;
+}
+
+header h1 {
+    font-size: 48px;
+    margin: 0;
+    color: #00f0ff; /* neon cyan */
+    text-shadow: 0 0 10px #00f0ff, 0 0 20px #00f0ff;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 20px;
+    margin-top: 15px;
+    color: #cfd8dc;
+    text-shadow: 0 0 5px #00f0ff;
+}
+
+.hero-title {
+    font-size: 52px;
+    margin-top: 15px;
+    color: #00f0ff;
+    text-shadow: 0 0 12px #00f0ff, 0 0 25px #00f0ff;
+}
+
+.hero-tagline {
+    font-size: 22px;
+    margin-top: 10px;
+    color: #cfd8dc;
+    text-shadow: 0 0 8px #00f0ff;
+}
+
+.hero-subtitle {
+    font-size: 18px;
+    margin-top: 6px;
+    color: #a0a0a0;
+    font-style: italic;
+}
+
+/* --- PROFILE PICTURE --- */
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #00f0ff;
+    box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    display: block;
+    margin: 0 auto 20px auto;
+    transition: 0.3s ease;
+}
+
+.profile-pic:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #00f0ff, 0 0 60px #00f0ff;
+}
+
+/* --- FLOATING ANIMATION --- */
+.floating {
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+    100% { transform: translateY(0px); }
+}
+
+/* --- SOCIAL MEDIA LINKS --- */
+.social-links {
+    margin-top: 25px;
+}
+
+.social-icon {
+    color: #00f0ff;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s ease;
+    text-shadow: 0 0 10px #00f0ff;
+}
+
+.social-icon:hover {
+    color: #0d0d0d;
+    background: #00f0ff;
+    padding: 6px 14px;
+    border-radius: 8px;
+    box-shadow: 0 0 25px #00f0ff, 0 0 50px #00f0ff;
+}
+
+/* --- CTA BUTTON --- */
+.cta-btn {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 28px;
+    background-color: #00f0ff;
+    color: #0d0d0d;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px #00f0ff, 0 0 30px #00f0ff;
+    transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px #00f0ff, 0 0 50px #00f0ff;
+}
+
+/* --- NAVIGATION BAR --- */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #111111;
+    padding: 14px 0;
+    box-shadow: 0 4px 20px rgba(0,255,255,0.2);
+    margin-top: 20px;
+    border-radius: 12px;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+nav a {
+    color: #e0e0e0;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #00f0ff;
+    color: #0d0d0d;
+    box-shadow: 0 0 15px #00f0ff, 0 0 30px #00f0ff;
+}
+
+/* --- CONTENT CONTAINER --- */
+.container {
+    width: 80%;
+    margin: 40px auto;
+    padding: 30px;
+    background: #1c1c1c;
+    border-radius: 16px;
+    box-shadow: 0 0 20px rgba(0,255,255,0.2);
+    border: 1px solid #00f0ff;
+    transition: 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 0 40px rgba(0,255,255,0.4);
+}
+
+/* --- SECTION HEADINGS --- */
+.container h2 {
+    color: #ff6aff;
+    border-left: 4px solid #00f0ff;
+    padding-left: 12px;
+    margin-bottom: 20px;
+    text-shadow: 0 0 5px #ff6aff;
+}
+
+/* --- TABLES --- */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background: #111111;
+    color: #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 15px rgba(0,255,255,0.2);
+}
+
+table td, table th {
+    border: 1px solid #222222;
+    padding: 12px;
+}
+
+table tr:nth-child(even) {
+    background: #1a1a1a;
+}
+
+/* --- IMAGES --- */
+img {
+    border-radius: 12px;
+    margin: 10px 0;
+    transition: 0.3s ease;
+    box-shadow: 0 0 10px rgba(0,255,255,0.2);
+}
+
+img:hover {
+    transform: scale(1.07);
+    box-shadow: 0 0 25px #00f0ff, 0 0 50px #00f0ff;
+}
+
+/* --- FOOTER --- */
+footer {
+    background: #1a1a1a;
+    padding: 25px;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 50px;
+    border-top: 2px solid #00f0ff;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 0 0 20px rgba(0,255,255,0.2);
+}
+
+/* --- BUTTON / CARD STYLE --- */
+.card {
+    background: #111111;
+    border-radius: 16px;
+    padding: 25px;
+    margin: 25px 0;
+    box-shadow: 0 0 20px rgba(0,255,255,0.2);
+    border: 1px solid #00f0ff;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 40px #00f0ff, 0 0 80px #00f0ff;
+}
+
+/* --- WHO AM I CARD FLEX LAYOUT --- */
+.whoami-card {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap; /* responsive */
+}
+
+.whoami-card .whoami-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 12px;
+    border: 3px solid #00f0ff;
+    box-shadow: 0 0 20px #00f0ff, 0 0 40px #00f0ff;
+    transition: 0.3s ease;
+}
+
+.whoami-card .whoami-pic:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 30px #00f0ff, 0 0 60px #00f0ff;
+}
+
+.whoami-card .whoami-text {
+    flex: 1;
+}
+/* ========================= */
+/* IMAGE POPUP MODAL (ADDED) */
+/* ========================= */
+.img-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.img-modal img {
+    max-width: 90%;
+    max-height: 85vh;
+    border-radius: 16px;
+    box-shadow: 0 0 30px #00f0ff;
+}
+
+.close-modal {
+    position: absolute;
+    top: 25px;
+    right: 35px;
+    font-size: 40px;
+    color: #00f0ff;
+    cursor: pointer;
+}
+/* ============================= */
+/* STANDARD FOOTER (ALL PAGES)   */
+/* ============================= */
+footer {
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    padding: 28px 20px;
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: #bdbdbd;
+    margin-top: 80px;
+    border-top: 2px solid #00f0ff;
+    border-radius: 22px 22px 0 0;
+    box-shadow: 0 -5px 30px rgba(0,255,255,0.25);
+}
+
+footer:hover {
+    color: #ffffff;
+}
+
+
+

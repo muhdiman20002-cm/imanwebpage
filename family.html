@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Family - Muhammad Iman</title>
+    <link rel="stylesheet" href="family.css">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+    <h1 class="hero-title">My Family</h1>
+    <p class="hero-subtitle">
+        The people who shape my values, strength, and journey
+    </p>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="experience.html">Experience</a>
+    <a href="education.html">Education</a>
+    <a href="family.html" class="active">Family</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="container">
+
+    <!-- FAMILY OVERVIEW -->
+    <section class="family-overview reveal">
+        <img src="family.jpeg" class="zoomable">
+        <div class="overview-text">
+            <h2>Our Family</h2>
+            <p>
+                My family is my greatest support system and source of motivation.
+                Through every phase of my life, they have guided me with love,
+                encouragement and strong values. Each member plays a unique role
+                in shaping who I am today.
+            </p>
+        </div>
+    </section>
+
+    <section class="family-values reveal">
+    <h2>Our Family Values</h2>
+
+    <div class="values-grid">
+
+        <div class="value-card">
+            <img src="love.jpeg" class="zoomable value-img">
+            <h4>Love & Support</h4>
+            <p>Always being there for one another through every challenge and success in life.</p>
+        </div>
+
+        <div class="value-card">
+            <img src="respect.jpeg" class="zoomable value-img">
+            <h4>Respect</h4>
+            <p>Respecting opinions, decisions, and differences among family members.</p>
+        </div>
+
+        <div class="value-card">
+            <img src="responsibility.jpeg" class="zoomable value-img">
+            <h4>Responsibility</h4>
+            <p>Being accountable, dependable, and committed to family roles and duties.</p>
+        </div>
+
+        <div class="value-card">
+            <img src="growth.jpeg" class="zoomable value-img">
+            <h4>Growing Together</h4>
+            <p>Encouraging personal growth while moving forward together as one family.</p>
+        </div>
+
+    </div>
+</section>
+
+
+    <!-- FAMILY MEMBERS -->
+    <section class="family-members">
+        <h2 class="section-title reveal">Family Members</h2>
+
+        <div class="member-grid">
+
+            <!-- PARENTS -->
+            <div class="member-card reveal parent">
+                <img src="ayah.jpeg" class="zoomable">
+                <h3>Father</h3>
+                <span>Head of the Family</span>
+                <p>A responsible and hardworking figure who always prioritizes the family’s well-being and instills discipline and integrity.</p>
+                <div class="member-overlay">Provider • Leader • Protector</div>
+            </div>
+
+            <div class="member-card reveal parent">
+                <img src="ibu.jpeg" class="zoomable">
+                <h3>Mother</h3>
+                <span>Heart of the Family</span>
+                <p>A loving and caring mother who provides endless support, guidance and emotional strength.</p>
+                <div class="member-overlay">Caregiver • Motivator • Emotional Support</div>
+            </div>
+
+            <!-- CHILDREN & OTHERS -->
+            <div class="member-card reveal child">
+                <img src="kakak.jpeg" class="zoomable">
+                <h3>Eldest Sister</h3>
+                <span>Role Model</span>
+                <p>A mature and responsible sister who leads by example and always gives thoughtful advice.</p>
+                <div class="member-overlay">Advisor • Role Model</div>
+            </div>
+
+            <div class="member-card reveal child">
+                <img src="abang2.jpeg" class="zoomable">
+                <h3>Second Brother</h3>
+                <span>Protective & Supportive</span>
+                <p>A supportive brother who values family bonding and encourages confidence.</p>
+                <div class="member-overlay">Supporter • Protector</div>
+            </div>
+
+            <div class="member-card reveal child">
+                <img src="abang3.jpeg" class="zoomable">
+                <h3>Third Brother</h3>
+                <span>Energetic & Motivating</span>
+                <p>A fun and energetic sibling who brings positivity and laughter into the family.</p>
+                <div class="member-overlay">Motivator • Positive Energy</div>
+            </div>
+
+            <div class="member-card reveal child">
+                <img src="iman.jpeg" class="zoomable">
+                <h3>Muhammad Iman</h3>
+                <span>Youngest Child</span>
+                <p>Ambitious, determined and striving for academic and personal excellence.</p>
+                <div class="member-overlay">Dreamer • Future Leader</div>
+            </div>
+
+            <div class="member-card reveal child">
+                <img src="abangipar.jpeg" class="zoomable">
+                <h3>Brother-in-law</h3>
+                <span>Family Support</span>
+                <p>A respectful person who shows care and a strong sense of commitment towards family values and relationships.</p>
+                <div class="member-overlay">Supportive • Cooperative</div>
+            </div>
+
+            <div class="member-card reveal child">
+                <img src="anakbuah.jpeg" class="zoomable">
+                <h3>Niece / Nephew</h3>
+                <span>Joy of the Family</span>
+                <p>The youngest member of the family who brings joy and strengthening the bond among family members.</p>
+                <div class="member-overlay">Happiness • Family Joy</div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-section reveal">
+        <a href="gallery.html" class="cta-btn">View Family Gallery</a>
+    </div>
+
+</div>
+
+<!-- IMAGE MODAL -->
+<div class="img-modal" id="imgModal">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg">
+</div>
+
+<footer>
+    © December 2025 - Created by Muhammad Iman | IMD318 JSI1105E
+</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+window.addEventListener('scroll', () => {
+    reveals.forEach(r => {
+        r.getBoundingClientRect().top < window.innerHeight - 100
+        ? r.classList.add('active')
+        : r.classList.remove('active');
+    });
+});
+
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+const closeModal = document.querySelector(".close-modal");
+
+document.querySelectorAll(".zoomable").forEach(img => {
+    img.onclick = () => {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+    };
+});
+
+closeModal.onclick = () => modal.style.display = "none";
+modal.onclick = e => {
+    if (e.target === modal) modal.style.display = "none";
+};
+</script>
+
+</body>
+</html>

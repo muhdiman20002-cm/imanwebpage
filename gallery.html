@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gallery - Muhammad Iman</title>
+    <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+    <h1 class="hero-title">Gallery</h1>
+    <p class="hero-subtitle">
+        Explore the moments and memories captured across various experiences
+    </p>
+</header>
+
+<!-- NAV -->
+<nav>
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="experience.html">Experience</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">Family</a>
+    <a href="gallery.html" class="active">Gallery</a>
+</nav>
+
+<div class="container">
+
+    <!-- ME -->
+    <section class="album-section reveal">
+        <h2 class="section-title">Me</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="me1.jpeg" class="zoomable">
+            <img src="me2.jpeg" class="zoomable">
+            <img src="me3.jpeg" class="zoomable">
+            <img src="me4.jpeg" class="zoomable">
+            <img src="me5.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- LIFE -->
+    <section class="album-section reveal">
+        <h2 class="section-title">Love</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="life1.jpeg" class="zoomable">
+            <img src="life2.jpeg" class="zoomable">
+            <img src="life3.jpeg" class="zoomable">
+            <img src="life4.jpeg" class="zoomable">
+            <img src="life5.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- LOVE -->
+    <section class="album-section reveal">
+        <h2 class="section-title">joy</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="love1.jpeg" class="zoomable">
+            <img src="love2.jpeg" class="zoomable">
+            <img src="love3.jpeg" class="zoomable">
+            <img src="love4.jpeg" class="zoomable">
+            <img src="love5.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- SPORT -->
+    <section class="album-section reveal">
+        <h2 class="section-title">Sport</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="sport1.jpeg" class="zoomable">
+            <img src="sport2.jpeg" class="zoomable">
+            <img src="sport3.jpeg" class="zoomable">
+            <img src="sport4.jpeg" class="zoomable">
+            <img src="sport5.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- RANDOM -->
+    <section class="album-section reveal">
+        <h2 class="section-title">Random</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="random1.jpeg" class="zoomable">
+            <img src="random2.jpeg" class="zoomable">
+            <img src="random3.jpeg" class="zoomable">
+            <img src="random4.jpeg" class="zoomable">
+            <img src="random5.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- MEMORABLE MOMENTS -->
+    <section class="album-section reveal">
+        <h2 class="section-title">Memorable Moments</h2>
+        <div class="section-divider"></div>
+        <div class="album-grid">
+            <img src="gallery1.jpeg" class="zoomable">
+            <img src="gallery2.jpeg" class="zoomable">
+            <img src="gallery3.jpeg" class="zoomable">
+            <img src="gallery4.jpeg" class="zoomable">
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta-section reveal">
+        <a href="index.html" class="cta-btn">Back to Home</a>
+    </div>
+
+</div>
+
+<!-- IMAGE MODAL -->
+<div class="img-modal" id="imgModal">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg">
+</div>
+
+<!-- ===== BACKGROUND MUSIC ===== -->
+<audio id="bgMusic" loop>
+    <source src="background-music.weba" type="audio/mpeg">
+    Your browser does not support the audio element.
+</audio>
+<button id="musicBtn" class="music-btn">⏸️ Music Playing</button>
+
+<footer>
+    © December 2025 - Created by Muhammad Iman | IMD318 JSI1105E
+</footer>
+
+<script>
+const reveals = document.querySelectorAll('.reveal');
+window.addEventListener('scroll', () => {
+    reveals.forEach(r => {
+        r.getBoundingClientRect().top < window.innerHeight - 100
+        ? r.classList.add('active')
+        : r.classList.remove('active');
+    });
+});
+
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+const closeModal = document.querySelector(".close-modal");
+
+document.querySelectorAll(".zoomable").forEach(img => {
+    img.onclick = () => {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+    };
+});
+
+closeModal.onclick = () => modal.style.display = "none";
+modal.onclick = e => {
+    if (e.target === modal) modal.style.display = "none";
+};
+
+// ===== BACKGROUND MUSIC CONTROL (AUTO-PLAY) =====
+const music = document.getElementById("bgMusic");
+const musicBtn = document.getElementById("musicBtn");
+
+// Auto-play music when page loads (browser may require user gesture in some cases)
+window.addEventListener("load", () => {
+    music.play().catch(() => {
+        musicBtn.textContent = "▶️ Play Music";
+    });
+});
+
+// Button to toggle music
+musicBtn.addEventListener("click", () => {
+    if (music.paused) {
+        music.play();
+        musicBtn.textContent = "⏸️ Music Playing";
+    } else {
+        music.pause();
+        musicBtn.textContent = "▶️ Play Music";
+    }
+});
+</script>
+
+</body>
+</html>

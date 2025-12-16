@@ -1,0 +1,172 @@
+/* --- GLOBAL STYLE --- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #0d0d0d;
+    color: #e0e0e0;
+}
+
+/* --- HEADER / HERO --- */
+header.hero {
+    text-align: center;
+    padding: 120px 20px 80px 20px;
+    background:
+        linear-gradient(135deg, rgba(45,0,60,0.85), rgba(80,0,100,0.85)),
+        url("music.jpeg") center / cover no-repeat;
+    color: #ff6aff;
+    position: relative;
+    overflow: hidden;
+}
+
+header.hero::before {
+    content:"";
+    position:absolute;
+    top:0; left:0;
+    width:100%; height:100%;
+    background: rgba(0,0,0,0.4);
+    z-index:0;
+}
+
+header.hero * {
+    position: relative;
+    z-index:1;
+}
+
+.hero-title {
+    font-size: 50px;
+    text-shadow: 0 0 12px #ff6aff, 0 0 25px #ff6aff;
+    margin-bottom: 15px;
+}
+
+.hero-subtitle {
+    font-size: 22px;
+    color: #e0e0e0;
+    text-shadow: 0 0 8px #ff6aff;
+}
+
+/* --- NAVIGATION BAR --- */
+nav {
+    display: flex;
+    justify-content: center;
+    background: #111111;
+    padding: 14px 0;
+    box-shadow: 0 4px 20px rgba(255,106,255,0.2);
+    margin: 20px auto;
+    border-radius: 12px;
+    width: 80%;
+}
+
+nav a {
+    color: #e0e0e0;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background-color: #ff6aff;
+    color: #0d0d0d;
+    box-shadow: 0 0 20px #ff6aff, 0 0 40px #ff6aff;
+}
+
+/* --- CONTAINER --- */
+.container { width: 80%; margin: 40px auto; }
+
+/* --- WHO AM I SECTION --- */
+.whoami-card {
+    display: flex; align-items: center; gap: 30px; flex-wrap: wrap;
+    background: linear-gradient(135deg, #2a002f, #5c0055);
+    padding: 25px; border-radius: 20px; border: 1px solid #ff6aff;
+    box-shadow: 0 0 35px rgba(255,106,255,0.4);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    margin-bottom: 40px;
+}
+.whoami-card:hover { transform: translateY(-5px) scale(1.02); box-shadow: 0 0 60px #ff6aff, 0 0 120px #ff6aff; }
+.whoami-img img { width:180px; height:180px; border-radius:50%; border:4px solid #ff6aff; box-shadow:0 0 25px #ff6aff,0 0 50px #ff6aff; transition:0.5s ease; }
+.whoami-img img:hover { transform:rotate(-5deg) scale(1.05); box-shadow:0 0 50px #ff6aff,0 0 100px #ff6aff; }
+.whoami-text { flex:1; }
+.whoami-text h2 { color:#ff6aff; font-size:28px; margin-bottom:12px; }
+.whoami-text p { font-size:17px; line-height:1.6; }
+
+/* --- PERSONALITY SECTION --- */
+.personality-card { display:flex; align-items:center; gap:30px; flex-wrap:wrap; background: linear-gradient(135deg,#2f002a,#55005c); padding:25px; border-radius:20px; border:1px solid #ff6aff; box-shadow:0 0 35px rgba(255,106,255,0.4); transition:0.4s ease; margin-bottom:40px; }
+.personality-card:hover { transform:translateY(-5px) scale(1.02); box-shadow:0 0 60px #ff6aff,0 0 120px #ff6aff; }
+.personality-text { flex:1; }
+.personality-text h2 { color:#ff6aff; font-size:28px; margin-bottom:12px; }
+.personality-text p { font-size:17px; line-height:1.6; }
+.personality-img img { width:180px; height:180px; border-radius:50%; border:4px solid #ff6aff; box-shadow:0 0 25px #ff6aff,0 0 50px #ff6aff; transition:0.5s ease; }
+.personality-img img:hover { transform:rotate(5deg) scale(1.05); box-shadow:0 0 50px #ff6aff,0 0 100px #ff6aff; }
+
+/* --- INTERESTS & HOBBIES --- */
+.interest-cards { display:flex; gap:25px; flex-wrap:wrap; }
+.interest-cards .card { flex:1; min-width:250px; background:#1c1c1c; padding:20px; border-radius:16px; border:1px solid #ff6aff; box-shadow:0 0 20px rgba(255,106,255,0.2); transition:0.3s ease; cursor:pointer; }
+.interest-cards .card:hover { transform:translateY(-4px); box-shadow:0 0 40px #ff6aff,0 0 80px #ff6aff; }
+.interest-cards h3 { color:#ff6aff; margin-bottom:10px; }
+
+/* --- Expandable nested content --- */
+.expand-content { display:none; margin-top:15px; }
+.expandable.expanded .expand-content { display:flex; flex-direction:column; animation:slideFade 0.5s ease forwards; }
+.sub-item { background:#1c1c1c; padding:12px; border-radius:12px; margin-top:10px; cursor:pointer; border:1px solid #ff6aff; box-shadow:0 0 10px rgba(255,106,255,0.2); }
+.expand-sub-content { display:none; margin-top:10px; gap:15px; display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); }
+.expandable-sub.expanded-sub .expand-sub-content { display:grid; animation:slideFade 0.5s ease forwards; }
+
+/* --- Samakan saiz gambar / Spotify --- */
+.sub-card img { width:100%; height:160px; object-fit:cover; border-radius:10px; cursor:zoom-in; }
+.sub-card iframe { border-radius:12px; height:120px; width:100%; }
+
+/* --- POPUP FULLSCREEN --- */
+.img-modal { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.9); justify-content:center; align-items:center; z-index:9999; }
+.img-modal img { max-width:90%; max-height:80vh; border-radius:14px; box-shadow:0 0 40px #ff6aff; }
+.close-modal { position:absolute; top:20px; right:30px; font-size:40px; color:#ff6aff; cursor:pointer; }
+
+/* --- ANIMATION --- */
+@keyframes slideFade { from {opacity:0; transform:translateY(20px);} to {opacity:1; transform:translateY(0);} }
+
+/* --- CTA BUTTON --- */
+.cta-section { text-align:center; margin-top:40px; }
+.cta-btn {
+    display:inline-block;
+    padding:14px 28px;
+    font-size:18px;
+    font-weight:bold;
+    color:#0d0d0d;
+    background:#ff6aff;
+    border:none;
+    border-radius:12px;
+    box-shadow:0 0 15px #ff6aff,0 0 30px #ff6aff;
+    text-decoration:none;
+    transition:0.3s ease;
+}
+.cta-btn:hover {
+    transform:scale(1.05);
+    box-shadow:0 0 30px #ff6aff,0 0 60px #ff6aff;
+}
+/* --- MOVIE VIDEO (REPLACE IMAGE) --- */
+.sub-card video {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    background: #000;
+}
+/* --- FOOTER (SAME AS HOMEPAGE) --- */
+footer {
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    padding: 28px 20px;
+    text-align: center;
+    font-size: 14px;
+    letter-spacing: 0.5px;
+    color: #bdbdbd;
+    margin-top: 80px;
+    border-top: 2px solid #00f0ff;
+    border-radius: 22px 22px 0 0;
+    box-shadow: 0 -5px 30px rgba(0,255,255,0.25);
+}
+
+footer:hover {
+    color: #ffffff;
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Muhammad Iman</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="floating">
+        <img src="profile.jpeg" alt="Profile Picture" class="profile-pic popup-img">
+    </div>
+
+    <h1 class="hero-title">Muhammad Iman</h1>
+    <p class="hero-tagline">Welcome to My Personal Space</p>
+    <p class="hero-subtitle">“A glimpse into my life, journey, and passions.”</p>
+
+    <!-- SOCIAL MEDIA (CONNECTED) -->
+    <div class="social-links">
+        <a href="https://www.instagram.com/_imanzhr" 
+           target="_blank" 
+           class="social-icon">
+           Instagram
+        </a>
+
+        <a href="https://www.tiktok.com/@llofaaaa" 
+           target="_blank" 
+           class="social-icon">
+           TikTok
+        </a>
+    </div>
+
+    <a href="biodata.html" class="cta-btn">Explore My Story</a>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="experience.html">Experience</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">Family</a>
+    <a href="gallery.html">Gallery</a>
+</nav>
+
+<div class="container">
+    <h2>About This Website</h2>
+    <p>
+        Welcome to my personal digital space where I share glimpses of my life, my passions, and my journey 
+        as a Diploma student at Universiti Teknologi MARA, Segamat. This website is designed to give a 
+        holistic view of who I am — from my academic endeavors to my hobbies, experiences, and the people 
+        and memories that have shaped me. Browse through the sections to discover more about my story, 
+        and feel free to explore at your own pace. This is not just a project; it’s a window into my world.
+    </p>
+
+    <div class="card whoami-card">
+        <img src="music.jpeg" alt="Profile Picture" class="whoami-pic popup-img">
+        <div class="whoami-text">
+            <h3>Who Am I?</h3>
+            <p>
+                I am Muhammad Iman, a 20-year-old from Rawang, Selangor. I am passionate about learning, 
+                sports, and creativity. Badminton is one of my favorite activities, and I have a soft spot 
+                for cats. Through this website, I aim to share my experiences, education, family ties, and 
+                personal hobbies. It is a blend of my academic life and personal interests, captured in a 
+                simple, clean, and interactive digital format. This is my journey, my reflections, and my 
+                passions all in one place.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Quick Links</h3>
+        <ul>
+            <li><a href="education.html">My Education</a></li>
+            <li><a href="family.html">My Family</a></li>
+            <li><a href="experience.html">My Experiences</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+    </div>
+</div>
+
+<footer>
+    © December 2025 - Created by Muhammad Iman | IMD318 JSI1105E
+</footer>
+
+<!-- IMAGE POPUP -->
+<div class="img-modal" id="imgModal">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg">
+</div>
+
+<script>
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+const closeBtn = document.querySelector(".close-modal");
+
+document.querySelectorAll(".popup-img").forEach(img => {
+    img.addEventListener("click", () => {
+        modal.style.display = "flex";
+        modalImg.src = img.src;
+    });
+});
+
+closeBtn.onclick = () => modal.style.display = "none";
+modal.onclick = e => {
+    if (e.target === modal) modal.style.display = "none";
+};
+</script>
+
+</body>
+</html>
